@@ -1,0 +1,348 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Rubik"
+}
+
+
+::-webkit-scrollbar {
+    width: 2px; 
+}
+
+::-webkit-scrollbar-track {
+    background: transparent; 
+}
+
+::-webkit-scrollbar-thumb {
+    background: grey; 
+}
+
+body {
+    background-color: black;
+}
+
+.leftmain {
+    min-width: 353px;
+    ;
+    margin: 10px 15px;
+
+
+}
+
+.lfirst {
+        border-radius: 10px;
+    height: 132px;
+    background-image: url("picture/ChatGPT Image May 12, 2026, 04_52_21 PM.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.loader-overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+
+    display:none;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(0,0,0,0.6);
+
+    z-index:99999;
+}
+
+.loader{
+    width:60px;
+    height:60px;
+
+    border:6px solid #444;
+    border-top:6px solid white;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+
+.lsvg {
+    height: 24px;
+}
+
+
+.flex {
+    display: flex;
+
+    align-items: center;
+    
+
+
+}
+
+.paddinglogo {
+    box-sizing: border-box;
+    padding: 10px 20px;
+}
+
+.rightmain {
+    width: calc(100vw - 353px);
+    ;
+    margin-right: 15px;
+
+}
+
+.rfirst {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    align-items: center;
+    background-color: #101010;
+    height: 64px;
+    border-radius: 10px 10px 0 0;
+}
+
+.parent {
+    display: flex;
+    margin-top: 30px;
+}
+
+.arrow img {
+    height: 18px;
+    color: grey;
+
+}
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 0px 20px;
+}
+
+.arrow {
+    gap: 15px;
+    padding: 0px 20px;
+}
+
+.login h1 {
+    font-size: 18px;
+    color: grey;
+}
+.deleteelem{
+   background: white;
+    position: absolute;
+    top: 235px;
+    height: 100px;
+    padding: 30px;
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    left: 275px;
+    width: 250px;
+}
+
+
+.login button {
+    border-radius: 30px;
+    font-size: 21px;
+    height: 56px;
+    width: 109px;
+}
+
+.lsecond {
+    background-color: #101010;
+    margin-top: 10px;
+    padding-bottom: 20px;
+}
+.playlistheader{color: white;
+height: 60px;
+display: flex;
+align-items: center;
+margin-left: 20px;
+}
+.playlist {
+    height: 350px;
+    overflow: auto;
+}
+
+.info {
+    max-width: 290px;
+
+}
+
+.infolist {
+    color: grey;
+    font-size: 12px;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    display: flex;
+    padding: 10px 20px;
+    border: 2px solid white;
+;
+    width: 280px;
+    font-size: 6px;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.subcard {
+    display: flex;
+    gap: 10px
+}
+
+.rsecond {
+    background-color: #1b1b1b;
+    min-height: calc(669.2px - 64px);
+    border-radius: 0 0 10px 10px;
+}
+
+.rsubsecond {
+    height: 500px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    overflow-y: scroll;
+}
+
+.folder {
+    max-height: 300px;
+    margin: 10px;
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+    padding:8px;
+}
+
+.folder :first-child {
+    height: 180px;
+    width: 250px;
+    border-radius: 10px;
+    margin: 10px auto;
+    background-image: url("picture/colorful-music-notes-background-with-sheet-music-disc-and-treble-clef-illustration-ai-generative-free-photo.jpg");
+    background-size: cover;
+    /* background-position: 0 -64px; */
+    background-repeat: no-repeat;
+}
+
+.folder :nth-child(2) {
+    font-size: medium;
+    text-align: center;
+    padding: 20px;
+}
+
+.seek {
+    height: 5px;
+    width: 96%;
+    background-color: white;
+    margin:35px auto 0 ;
+    border-radius: 20px;
+    position: relative;
+}
+
+
+
+.borderdiv {
+    height: 4px;
+    background-color:#F43F5E;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.one {
+    width: 300px;
+    font-size: xx-small;
+    margin: 10px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    
+}
+.subone{
+    color: white;
+    width: 300px;
+    margin: 10px;
+    overflow: hidden;
+    height: 39px;
+    overflow-wrap: anywhere;
+}
+.seek{
+    -webkit-appearance: none;
+    width:95%;
+    height: 5px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    
+
+}
+.seek::-webkit-slider-runnable-track
+{  height: 4px;
+    background-color: white;
+    cursor: pointer;
+}
+.seek::-webkit-slider-thumb
+{   -webkit-appearance: none;
+    height: 14px;
+    width: 14px;
+    background-color: #F43F5E;
+    border-radius: 50%;
+    margin-top: -4px;
+    cursor: pointer;
+
+}
+#playbut{
+    transition: linear;
+    transition-duration: 10s;
+}
+.volumeseek{
+    -webkit-appearance: none;
+    width:40px;
+    height: 5px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    
+
+}
+.volumeseek::-webkit-slider-runnable-track
+{  height: 4px;
+    background-color: white;
+    cursor: pointer;
+}
+.volumeseek::-webkit-slider-thumb
+{   -webkit-appearance: none;
+    height: 14px;
+    width: 14px;
+    background-color: #F43F5E;
+    border-radius: 50%;
+    margin-top: -4px;
+    cursor: pointer;
+
+}

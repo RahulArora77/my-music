@@ -1,0 +1,16 @@
+.invert{filter: invert(1);}
+.color{background-color: #121212;}
+.white{color: white;}
+.liststyle{list-style-type: none;}
+.border{border: 2px solid grey;}
+.uflex{display: flex;}
+.mainradius{border-radius: 8px;}
+.justify{
+    
+    align-items: center;
+    gap: 20px;
+}
+.relative{
+    position: relative;
+}
+
